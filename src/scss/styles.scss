@@ -1,0 +1,199 @@
+// Import all of Bootstrap’s CSS
+@import "bootstrap/scss/bootstrap";
+
+$primary: #fad725;
+$secondary: #6f77f1;
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  font-family: "poppins";
+  background-color: white;
+}
+
+nav {
+  div {
+    a {
+      font-size: medium;
+      img {
+        height: 11px;
+        width: 11px;
+      }
+    }
+    div {
+      ul {
+        margin-right: 0px !important;
+        margin-left: auto;
+
+        li {
+          font-size: small;
+          color: #212528;
+        }
+      }
+      form {
+        .search-custom {
+          border: 1px solid black;
+          border-radius: 4px;
+          text-align: center;
+        }
+        .btn-custom {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background-color: $primary;
+        }
+      }
+    }
+  }
+}
+.hero {
+  div {
+    div {
+      div {
+        h1 {
+          .hero-expert {
+            color: #6f77f1;
+            display: inline-block;
+            transform: rotate(-9deg);
+            border: 1px solid #6f77f1;
+            font-size: medium;
+            padding-top: 2px;
+            padding-bottom: 2px;
+            padding-left: 5px;
+            padding-right: 5px;
+          }
+        }
+        p {
+          color: #727272;
+        }
+        div {
+          justify-content: center;
+          align-items: center;
+          .custom-btn {
+            background-color: $primary !important;
+            border: none !important;
+            display: flex;
+            border-radius: 4px;
+          }
+          .tour-section {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            width: 50%;
+            height: 50%;
+          }
+        }
+      }
+    }
+    .creative-card {
+      gap: 8px;
+      padding-bottom: 15px;
+      padding-top: 15px;
+
+      div {
+        img {
+          margin-right: -20px;
+        }
+        p {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: #6f77f1;
+          width: 53px;
+          height: 53px;
+          border: 1px dashed #6f77f1;
+          border-radius: 50%;
+          background-color: #cfd0ff;
+          text-align: center;
+          margin-bottom: 0px;
+        }
+      }
+    }
+    .creative-card:hover {
+      background: rgba(255, 255, 255, 0.49);
+      box-shadow: 0px 3.16955px 52.2976px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(14.263px);
+      /* Note: backdrop-filter has minimal browser support */
+      border-radius: 1.58478px;
+    }
+  }
+}
+
+.features .card {
+  background: #ffffff;
+  border: none;
+  box-shadow: 0px 17px 33px -14px rgba(2, 22, 5, 0.07);
+  border-radius: 5px;
+}
+
+.optimise .step-icon {
+  padding-top: 56px;
+  padding-bottom: 60px;
+}
+
+.custom-span {
+  color: $secondary;
+}
+
+.optimise .step-card {
+  height: 472px;
+  width: 400px;
+  background: none;
+  border: none;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 92px;
+  padding-top: 56px;
+  padding-left: 34px;
+  padding-right: 44px;
+
+  // Remove later
+  background: #ffffff;
+  border-bottom: 4px solid #717ae0;
+  box-shadow: 0px 10px 14px 2px rgba(14, 17, 60, 0.03);
+
+  .step-number {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 230px;
+
+    text-align: center;
+    z-index: -1;
+    line-height: 1;
+    font-weight: 500;
+
+    color: #fafaff;
+  }
+  .step-icon {
+    width: 77px;
+    height: auto;
+  }
+
+  .cart-body {
+    p {
+      font-size: 17px;
+    }
+  }
+}
+.step-card:hover {
+  background: #ffffff;
+  border-bottom: 4px solid #717ae0;
+  box-shadow: 0px 10px 14px 2px rgba(14, 17, 60, 0.03);
+}
+
+.ads {
+  padding-top: 98px;
+  padding-bottom: 98px;
+  background-color: #fafafa;
+}
+
+.ads .custom-btn {
+  background-color: $primary !important;
+  border: none !important;
+  color: #212528;
+  border-radius: 4px;
+}
