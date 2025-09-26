@@ -191,9 +191,119 @@ nav {
   background-color: #fafafa;
 }
 
-.ads .custom-btn {
+.custom-btn {
   background-color: $primary !important;
   border: none !important;
   color: #212528;
   border-radius: 4px;
+}
+
+.services {
+  padding-top: 100px;
+  padding-bottom: 84px;
+
+  .services-card {
+    border: none;
+    background: none;
+    padding-top: 34px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 26px;
+
+    .icon-box {
+      // align-self: start; in media query
+      align-self: center;
+      width: 71px;
+      height: 71px;
+    }
+    .read-more-link {
+      color: $secondary;
+      text-decoration: none;
+    }
+  }
+
+  .services-card:hover {
+    background: #ffffff;
+    box-shadow: 0px 34px 50px -17px rgba(2, 22, 5, 0.1);
+  }
+}
+
+.reasons {
+  background-color: #fafafa;
+  padding-top: 79px;
+  padding-bottom: 89px;
+  .conatiner {
+    // max-width: 1165px;
+    // max-height: 744px;
+  }
+  .custom-span {
+    color: $secondary;
+  }
+  .feature-card {
+    background-color: #ffffff;
+    // padding-top: 48px;
+    padding-left: 36px;
+    padding-right: 36px;
+    padding-bottom: 58px;
+    .reasons-heading {
+      padding-bottom: 23px;
+    }
+  }
+  .feature-card:hover {
+    background: #ffffff;
+    box-shadow: 0px 34px 50px -17px rgba(2, 22, 5, 0.1);
+  }
+  .feature-card {
+    padding-top: 46px;
+    // padding-bottom: 58px;
+    .btn-custom {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: $primary;
+      border: none !important;
+      color: #212528;
+      border-radius: 4px;
+    }
+    img {
+      height: 210px;
+      width: auto;
+    }
+  }
+}
+
+.questions {
+  padding-top: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+
+  .feature-item {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    background: #ffffff;
+    box-shadow: 5px 25px 37px rgba(2, 22, 5, 0.06);
+    border-radius: 4px;
+  }
+}
+
+.stats {
+  padding-left: 10px;
+  padding-right: 10px;
+
+  .stat-dot {
+    height: 14px;
+    width: 14px;
+    border-radius: 50%;
+  }
+}
+
+.checkout {
+  padding-top: 87px;
+  form {
+    gap: 15px;
+    input {
+      background-color: #f2f2f2;
+      font-size: small;
+    }
+  }
 }
