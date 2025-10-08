@@ -150,9 +150,9 @@ nav {
   padding-right: 44px;
 
   // Remove later
-  background: #ffffff;
-  border-bottom: 4px solid #717ae0;
-  box-shadow: 0px 10px 14px 2px rgba(14, 17, 60, 0.03);
+  // background: #ffffff;
+  // border-bottom: 4px solid #717ae0;
+  // box-shadow: 0px 10px 14px 2px rgba(14, 17, 60, 0.03);
 
   .step-number {
     position: absolute;
@@ -281,6 +281,8 @@ nav {
     padding-top: 16px;
     padding-bottom: 16px;
     background: #ffffff;
+  }
+  .feature-item:hover{
     box-shadow: 5px 25px 37px rgba(2, 22, 5, 0.06);
     border-radius: 4px;
   }
@@ -290,10 +292,18 @@ nav {
   padding-left: 10px;
   padding-right: 10px;
 
-  .stat-dot {
-    height: 14px;
-    width: 14px;
+  .dot {
+    display: inline-block !important;
+    width: 10px;
+    height: 10px;
     border-radius: 50%;
+    margin-right: -10px;
+  }
+  .stat-container {
+    padding-top: 55px;
+    padding-bottom: 89px;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
   }
 }
 
@@ -305,5 +315,313 @@ nav {
       background-color: #f2f2f2;
       font-size: small;
     }
+  }
+}
+
+.pricing-section {
+  background-color: #fafafa;
+  padding-top: 53px;
+  padding-bottom: 66px;
+
+  .price-card {
+    background: #ffffff;
+    border-color: #ffffff;
+    border-radius: 4px;
+  }
+
+  .price-card:hover {
+    background-color: $secondary;
+    color: #ffffff !important;
+    transform: scale(1.08);
+    ul {
+      color: #ffffff !important;
+    }
+    button {
+      background-color: $primary;
+      border-color: $primary;
+    }
+  }
+}
+
+.members {
+  padding-top: 78px;
+  padding-bottom: 170px;
+
+  .member-card {
+    padding-top: 56px;
+    padding: 44px;
+    padding-left: 37px;
+    padding-right: 37px;
+    background: #ffffff;
+    border: 1px solid #efefef;
+
+    h5 {
+      padding-top: 10px;
+    }
+    h5:hover {
+      color: $secondary;
+    }
+
+    .social {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+  .member-card:hover {
+    background: #ffffff;
+    box-shadow: 0px 34px 50px -17px rgba(2, 22, 5, 0.1);
+  }
+}
+
+.testimonial-section {
+  padding-top: 2px;
+  padding-bottom: 100px;
+  text-align: center;
+
+  .testimonial-card {
+    padding: 30px;
+    margin: 15px;
+    min-height: 220px;
+    background: #ffffff;
+    border: 1px solid #efefef;
+  }
+
+  .testimonial-card:hover {
+    background: #ffffff;
+    box-shadow: 0px 34px 50px -17px rgba(2, 22, 5, 0.1);
+  }
+
+  .client-name {
+    font-weight: 600;
+    font-size: 1rem;
+  }
+}
+
+.subscribe-section {
+  padding: 0 0;
+  text-align: center;
+
+  .subscribe-box {
+    background-color: #fafafa;
+    border-radius: 16px;
+    padding: 40px 30px;
+    max-width: 700px;
+    margin: auto;
+
+    .form-control {
+      background: #ffffff;
+      border: 1px solid #c3c6d0;
+      border-radius: 6px;
+    }
+
+    .btn-subscribe {
+      background-color: $secondary;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      transition: 0.3s;
+    }
+  }
+}
+
+footer {
+  background-color: #fff;
+  padding: 100px 0 20px;
+  text-align: center;
+
+  .brand-logo {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+  }
+
+  .footer-links {
+    padding-top: 20px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+  }
+
+  .footer-links a:hover {
+    color: $secondary;
+  }
+
+  .footer-bottom {
+    font-size: 0.85rem;
+    color: #888;
+    margin-top: 25px;
+  }
+
+  .footer-bottom a {
+    color: #888;
+    text-decoration: none;
+    margin-left: 15px;
+  }
+
+  .footer-bottom a:hover {
+    color: #6c63ff;
+  }
+
+  @media (max-width: 768px) {
+    .footer-links {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      gap: 5px;
+    }
+  }
+}
+
+// MEDIA QUERY
+
+@media (min-width: 715px) {
+  .checkout {
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 20px;
+    .custom-gap {
+      gap: 0 !important;
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  .navbar {
+    padding-top: 30px;
+    padding-left: 100px;
+    padding-right: 100px;
+
+    .navbar-brand {
+      font-size: 40px;
+    }
+
+    .search-custom {
+      width: 204px;
+    }
+    .btn-custom {
+      width: 83px;
+      height: 60px;
+    }
+  }
+
+  .hero {
+    padding-left: 100px;
+    padding-right: 100px;
+    position: relative;
+
+    .custom-hero {
+      display: flex;
+      flex-direction: row-reverse;
+      justify-content: space-between;
+      align-items: center;
+
+      > div {
+        flex: 1;
+      }
+    }
+
+    .creative-card {
+      position: absolute;
+      bottom: 30px;
+      right: 600px;
+      max-width: 260px;
+      background: rgba(255, 255, 255, 0.49);
+      box-shadow: 0px 3.16955px 52.2976px rgba(0, 0, 0, 0.1);
+      backdrop-filter: blur(14.263px);
+      /* Note: backdrop-filter has minimal browser support */
+      border-radius: 1.58478px;
+    }
+
+    h1 {
+      font-size: 42px;
+    }
+  }
+
+  .optimise {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+
+  .ads {
+    padding-left: 150px;
+    padding-right: 150px;
+  }
+
+  .services {
+    padding-left: 150px;
+    padding-right: 150px;
+
+    .icon-box {
+      align-self: flex-start !important;
+    }
+  }
+
+  .reasons {
+    padding-left: 150px;
+    padding-right: 150px;
+
+    .container .title {
+      padding-left: 120px;
+      padding-right: 120px;
+    }
+  }
+
+  .questions {
+    padding-left: 100px;
+    padding-right: 100px;
+
+    h2,
+    p {
+      text-align: start;
+    }
+
+    .feature-item {
+      padding-left: 43px;
+      padding-right: 43px;
+      padding-top: 16px;
+      padding-bottom: 16px;
+      flex-direction: row !important;
+      justify-content: flex-start;
+
+      .custom-start {
+        text-align: start;
+      }
+    }
+  }
+
+  .stats {
+    padding-left: 200px;
+    padding-right: 200px;
+
+    .stat-card{
+      flex-direction: row !important;
+      justify-content: space-around;
+    }
+  }
+
+  .checkout {
+    padding-left: 100px;
+    padding-right: 100px;
+
+    .custom-gap {
+      gap: 0 !important;
+    }
+  }
+
+  .members{
+    padding-left: 200px;
+    padding-right: 200px;
+
+      .member-title{
+        padding-left: 100px;
+        padding-right: 100px;
+      }
   }
 }
