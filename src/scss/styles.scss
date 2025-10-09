@@ -282,7 +282,7 @@ nav {
     padding-bottom: 16px;
     background: #ffffff;
   }
-  .feature-item:hover{
+  .feature-item:hover {
     box-shadow: 5px 25px 37px rgba(2, 22, 5, 0.06);
     border-radius: 4px;
   }
@@ -600,7 +600,7 @@ footer {
     padding-left: 200px;
     padding-right: 200px;
 
-    .stat-card{
+    .stat-card {
       flex-direction: row !important;
       justify-content: space-around;
     }
@@ -615,13 +615,13 @@ footer {
     }
   }
 
-  .members{
+  .members {
     padding-left: 200px;
     padding-right: 200px;
 
-      .member-title{
-        padding-left: 100px;
-        padding-right: 100px;
-      }
+    .member-title {
+      padding-left: 100px;
+      padding-right: 100px;
+    }
   }
 }
